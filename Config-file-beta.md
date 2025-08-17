@@ -1,0 +1,1 @@
+This will have the same type of layout as xenia the xbox 360 emulator .config file but also different (** HELP WANTED **)
